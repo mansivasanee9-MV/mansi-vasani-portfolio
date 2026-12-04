@@ -25,3 +25,6 @@ Styles: css/style.css. Behaviour: js/main.js.
 ## Project images
 Each project uses assets/mockups/<project>.webp (1448x1086, 4:3) and a smaller <project>-760.webp.
 To change one, replace both files, keeping the names and the 4:3 shape.
+
+The Mobile App UI and SaaS & Dashboard UI cards are set in APPS in tools/content.py (Figma link, text and
+image name). Their images follow the same rule: mobile-app-ui and saas-dashboard-ui, .webp and -760.webp.
